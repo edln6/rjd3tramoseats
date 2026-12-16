@@ -25,6 +25,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   [\#98](https://github.com/rjdverse/rjd3tramoseats/issues/98). Function
   [`.jtramoseats()`](https://rjdverse.github.io/rjd3tramoseats/reference/deprecated-rjd3tramoseats.md)
   now deprecated
+- Updated jdplus-main JARS from 3.9.1-SNAPSHOT to
+  [3.10.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.10.0)
 
 ### [3.9.0](https://github.com/rjdverse/rjd3tramoseats/compare/v3.8.0...v3.9.0) - 2026-09-23
 
